@@ -1,0 +1,71 @@
+/* responsive design, css, html, fonts, virtualização */
+@media(min-width: 769px) and (max-width:1024px){
+    .oito-vezes{
+        left:420px;
+        top:auto;
+    }
+    .checmark{
+        left: 360px;
+    }
+    .oferta-de-lancamento{
+        line-height: normal;
+    }
+}
+
+
+/*Virtualização*/
+
+@font-face {
+    font-family:dragonball;
+    src: url('/fonts/Dragon_Ball.otf');
+}
+
+@font-face {
+    font-family:roblox ;
+    src: url('/fonts/RobloxFont-Regular.ttf');
+}
+
+@font-face {
+    font-family:terro ;
+    src: url('/fonts/October\ Crow.ttf');
+}
+
+@font-face {
+    font-family:escrita ;
+    src: url('/fonts/faith.otf');
+}
+
+@font-face {
+    font-family:dexter ;
+    src: url('/fonts/Another\ Danger\ Slanted\ -\ Demo.otf');
+}
+
+h1{
+    font-family: dragonball;
+    color: rgb(0, 255, 179);
+    font-size: 70px;
+}
+
+h2{
+    font-family: roblox;
+    color: rgb(255, 0, 0);
+    font-size: 70px;
+}
+
+h3{
+    font-family: escrita;
+    color: rgb(0, 0, 0);
+    font-size: 70px;
+}
+
+h4{
+    font-family: terro;
+    color: #cc1100;
+    font-size: 70px;
+}
+
+h5{
+    font-family: dexter;
+    color: rgb(0, 255, 0);
+    font-size: 70px;
+}
